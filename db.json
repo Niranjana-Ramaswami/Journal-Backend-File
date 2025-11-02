@@ -1,0 +1,82 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "user",
+      "password": "1234"
+    },
+    {
+      "id": "6f42",
+      "username": "new",
+      "password": "456"
+    },
+    {
+      "id": "744a",
+      "username": "Niranjana ",
+      "password": "2004"
+    },
+    {
+      "id": "7ee5",
+      "username": "Niranjana",
+      "password": "12345"
+    }
+  ],
+  "journals": [
+    {
+      "id": "2fe8",
+      "date": "",
+      "note": "",
+      "emoji": "😊",
+      "mood": "😊"
+    },
+    {
+      "id": "40f6",
+      "date": "2025-11-06",
+      "note": "",
+      "emoji": "😊",
+      "mood": "😊"
+    },
+    {
+      "id": "56e4",
+      "date": "",
+      "note": "",
+      "emoji": "😊",
+      "mood": "😊"
+    },
+    {
+      "id": "1652",
+      "date": "2025-11-10",
+      "note": "cx",
+      "emoji": "😊",
+      "mood": ""
+    },
+    {
+      "id": "2f89",
+      "date": "2025-11-11",
+      "note": "dbx",
+      "emoji": "😔",
+      "mood": ""
+    },
+    {
+      "id": "c3a9",
+      "date": "2025-11-02",
+      "note": "Went for a Evening Walk",
+      "emoji": "😌",
+      "mood": "Calm"
+    },
+    {
+      "id": "4cce",
+      "date": "2025-11-03",
+      "note": "happy day",
+      "emoji": "😊",
+      "mood": "Happy"
+    },
+    {
+      "id": "5cdc",
+      "date": "2025-11-13",
+      "note": "dgfbngfvn",
+      "emoji": "😰",
+      "mood": "Anxious"
+    }
+  ]
+}
