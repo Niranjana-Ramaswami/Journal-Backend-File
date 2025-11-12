@@ -6,77 +6,45 @@
       "password": "1234"
     },
     {
-      "id": "6f42",
-      "username": "new",
-      "password": "456"
-    },
-    {
-      "id": "744a",
-      "username": "Niranjana ",
-      "password": "2004"
-    },
-    {
-      "id": "7ee5",
-      "username": "Niranjana",
+      "id": "2",
+      "username": "kiran",
       "password": "12345"
+    },
+    {
+      "id": "3",
+      "username": "user1",
+      "password": "12345"
+    },
+    {
+      "id": "4",
+      "username": "new",
+      "password": "New@123"
     }
   ],
   "journals": [
     {
-      "id": "2fe8",
-      "date": "",
-      "note": "",
+      "date": "2025-11-12",
+      "note": "gjgh",
       "emoji": "😊",
-      "mood": "😊"
+      "mood": "Happy",
+      "userId": "2",
+      "id": 1
     },
     {
-      "id": "40f6",
-      "date": "2025-11-06",
-      "note": "",
+      "date": "2025-11-04",
+      "note": "feeling happy",
       "emoji": "😊",
-      "mood": "😊"
+      "mood": "Happy",
+      "userId": "1",
+      "id": 2
     },
     {
-      "id": "56e4",
-      "date": "",
-      "note": "",
-      "emoji": "😊",
-      "mood": "😊"
-    },
-    {
-      "id": "1652",
-      "date": "2025-11-10",
-      "note": "cx",
-      "emoji": "😊",
-      "mood": ""
-    },
-    {
-      "id": "2f89",
       "date": "2025-11-11",
-      "note": "dbx",
-      "emoji": "😔",
-      "mood": ""
-    },
-    {
-      "id": "c3a9",
-      "date": "2025-11-02",
-      "note": "Went for a Evening Walk",
-      "emoji": "😌",
-      "mood": "Calm"
-    },
-    {
-      "id": "4cce",
-      "date": "2025-11-03",
-      "note": "happy day",
-      "emoji": "😊",
-      "mood": "Happy"
-    },
-    {
-      "id": "5cdc",
-      "date": "2025-11-13",
-      "note": "dgfbngfvn",
-      "emoji": "😰",
-      "mood": "Anxious"
+      "note": "feeling lone",
+      "emoji": "😨",
+      "mood": "Fearful",
+      "userId": "1",
+      "id": 3
     }
   ]
 }
